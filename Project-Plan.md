@@ -1,6 +1,6 @@
 ## Roles and Responsibilities
-* Project manager - 
-* Documentation and wiki management - 
+* Project manager - Meelis Perli
+* Documentation and wiki management - Paul Liibert
 * Developers - Meelis Perli, Paul Liibert, Einar Linde, Claudia Kittask
 
 ## Communication
