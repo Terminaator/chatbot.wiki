@@ -1,1 +1,1 @@
-1. The user should be able to ask the bot about his/hers timetable
+1. The unauthenticated user should be able to ask the bot about general information.
