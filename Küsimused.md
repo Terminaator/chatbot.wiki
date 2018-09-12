@@ -5,3 +5,4 @@
 5. Kas chatbot peab arvestama ka eelmisi küsimusi?
 6. Mida soovitate kasutada arendamiseks(keel, jms)?
 7. Dokumentatsioon
+8. Kuidas süsteem välja näeb nagu, mida soovite saada täpsemalt.
