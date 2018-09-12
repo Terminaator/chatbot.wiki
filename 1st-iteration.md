@@ -3,4 +3,5 @@ Main purpose of this project is to make ÕIS2 more open and easier to use. Our m
 #### Who is going to use the system?
 This system will be used by students, staff members and people who want to learn about the university.
 #### What type of system it will be (e.g. a Web API, a Web frontend, a mobile app, a desktop app?) and what will the system allow its users to achieve?
+The system will be a web application. It allows its users to easily access data from ÕIS2
 [Project Plan](https://github.com/Terminaator/chatbot/wiki/Project-Plan)
