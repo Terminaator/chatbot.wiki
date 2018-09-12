@@ -1,0 +1,1 @@
+1. Kas on vaja log süsteemi?
