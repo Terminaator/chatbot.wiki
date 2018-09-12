@@ -1,1 +1,1 @@
-1. The user should be able to ask the bot about their timetable
+1. The user should be able to ask the bot about his/hers timetable
