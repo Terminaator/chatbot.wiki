@@ -1,1 +1,2 @@
-Welcome to the chatbot wiki!
+# Slack
+https://oisbot.slack.com
