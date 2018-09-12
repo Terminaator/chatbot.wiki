@@ -1,12 +1,15 @@
 ## Unauthenticated user
-1. Unauthenticated user should be able to ask the bot about general information.
-2. Unauthenticated user should be able to ask the bot about courses in university.
-3. User should be able to 
+1. User should be able to authenticate.
+2. User should be able to ask the bot about general information.
+3. User should be able to ask the bot about courses in university.
+4. User should be able to ask the bot about structual unit of TU.
+5. User should be able to ask the bot about educational institutions of TU.
+6. User should be able to ask the bot about courses in TU.
+7. User should be able to ask the bot about curriculum in TU.
 
 ## Authenticated user
-1. Authenticated user should be able to ask the bot about his/hers detail s.
-2. User should be able to authenticate.
-3. User should be able to ask the bot about his/hers notifications.
+1. User should be able to ask the bot about his/hers detail s.
+2. User should be able to ask the bot about his/hers notifications.
 
 
 ## miscellaneous
