@@ -2,3 +2,4 @@
 2. Kes on sihtgrupp?
 3. Annab abi, mida õppida?
 4. Tehnoloogia
+5. Kas chatbot peab arvestama ka eelmisi küsimusi?
