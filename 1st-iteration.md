@@ -3,3 +3,4 @@
 #### Who is going to use the system?
 
 #### What type of system it will be (e.g. a Web API, a Web frontend, a mobile app, a desktop app?) and what will the system allow its users to achieve?
+[Project Plan](https://github.com/Terminaator/chatbot/wiki/Project-Plan)
