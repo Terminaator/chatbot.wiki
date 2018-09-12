@@ -4,3 +4,4 @@
 4. Tehnoloogia
 5. Kas chatbot peab arvestama ka eelmisi küsimusi?
 6. Mida soovitate kasutada arendamiseks(keel, jms)?
+7. Dokumentatsioon
