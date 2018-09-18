@@ -11,4 +11,4 @@
 11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
 12. Milline on koige keerulisem kusimus mida voidakse kusida?
 12.5. Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
-13. Kui palju inimesi korraga kasutaks seda? Kui optimeeritudpeab olema?
+13. Kui palju inimesi korraga kasutaks seda? Kui optimeeritud peab olema?
