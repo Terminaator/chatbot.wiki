@@ -8,5 +8,5 @@
 8. Kuidas süsteem välja näeb nagu, mida soovite saada täpsemalt.
 9. Loomulik või käsklused
 10. Milline ois2 tuleb ja mis seal teha saab
-11. Kui kiiresti peaks kasutaja soovitud info katte saama?
+11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
 12. 
