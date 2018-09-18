@@ -9,4 +9,4 @@
 9. Loomulik või käsklused
 10. Milline ois2 tuleb ja mis seal teha saab
 11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
-12. 
+12. Milline on koige keerulisem kusimus mida voidakse kusida?
