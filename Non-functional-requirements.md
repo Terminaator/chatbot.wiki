@@ -4,3 +4,4 @@
 4. The application should have 0 CSS mistakes according to CSS Validator.
 5. The application should scale 100% with desktop, tablet and mobile screen sizes
 6. The bot should return an answer in at most 3 seconds provided it's not overused.
+7. Errors shouldn't crash the system.
