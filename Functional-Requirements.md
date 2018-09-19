@@ -10,13 +10,11 @@
 3. User should be able communicate with the bot in natural Estonian language.
 
 ## Authenticated user
-1. User should be able to ask the bot about:
-   * his/hers
-      * general data (number of study book, Id code, etc)
-      * notifications (show number of new messages)
-      * course schedule
-   * persons in TU.
-
+1. User should be able to ask the bot about his/hers:
+   * general data (number of study book, Id code, etc)
+   * notifications (show number of new messages)
+   * course schedule
+2. User should be able to ask the bot about people in TU.
 
 ## miscellaneous
 1. The bot should always give a reasonable answer.
