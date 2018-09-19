@@ -5,3 +5,4 @@
 5. The application should scale 100% with desktop, tablet and mobile screen sizes
 6. The bot should return an answer in at most 3 seconds. Unless there are more than 10 queries at the same time.
 7. Errors shouldn't crash the system.
+8. Project can be given over to next year students.
