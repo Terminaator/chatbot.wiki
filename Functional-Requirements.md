@@ -9,9 +9,11 @@
 3. User should be able communicate with the bot in natural Estonian language.
 
 ## Authenticated user
-1. User should be able to ask the bot about his/hers detail s.
-2. User should be able to ask the bot about his/hers notifications.
-3. User should be able to ask the bot about persons in TU.
+1. User should be able to ask the bot about:
+   * his/hers
+      * detail(s).
+      * notifications.
+   *persons in TU.
 
 
 ## miscellaneous
