@@ -12,8 +12,9 @@
 ## Authenticated user
 1. User should be able to ask the bot about:
    * his/hers
-      * detail(s).
-      * notifications.
+      * general data (number of study book, Id code, etc)
+      * notifications (show number of new messages)
+      * curriculum
    * persons in TU.
 
 
