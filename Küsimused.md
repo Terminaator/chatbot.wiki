@@ -13,7 +13,9 @@
 12.1 Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
 13. Kui palju inimesi korraga kasutaks seda? Kui optimeeritud peab olema?
 14. Kas ainult info/teabe/soovituste saamiseks või ka muudatuste tegemise vahend (nt registreeri ainele)? 
-
-15. 
+15. Mis peaks olema tehtud, et lugeda projekti lõpetatuks?
+16. Kas chatbot peab mingit infot kasutaja kohta salvestama?
+17. Kas peab olema mingi statistika(näiteks millal kasutatkse, mida küsitakse, ..)?
+18. Kas on vajalik tutorial(kuidas kasutada chatbot)?
 
 For one Chatbots are great at customer service, **_handling simple to very complex requests_**. In ÕIS 2 context the bot could be used to ask information about my academic progress and all information around it, **send reminders**, ****make smart suggestions and more****, inside your favourite environment, like WhatsApp or Facebook Messenger. The **_chatbots front-end functionality can also be placed to ut.ee main_** page and be sort of a “continues project” emphasising machine learning.
