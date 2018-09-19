@@ -10,5 +10,7 @@
 10. Milline ois2 tuleb ja mis seal teha saab (https://ois2.ut.ee/#/dashboard)
 11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
 12. Milline on koige keerulisem kusimus mida voidakse kusida?
-12.5. Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
+12.1 Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
 13. Kui palju inimesi korraga kasutaks seda? Kui optimeeritud peab olema?
+14. Kas ainult info/teabe/soovituste saamiseks või ka muudatuste tegemise vahend (nt registreeri ainele)? 
+15. 
