@@ -1,4 +1,4 @@
-## Unauthenticated user
+## All users
 1. User should be able to authenticate.
 3. User should be able to ask the bot about general information like:
    * courses in TU.
