@@ -15,3 +15,4 @@
 
 ## miscellaneous
 1. The bot should always give a reasonable answer.
+2. The bot should ask the User for specifying information if required.
