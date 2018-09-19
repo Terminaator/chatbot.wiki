@@ -1,7 +1,9 @@
 ## Unauthenticated user
 1. User should be able to authenticate.
 2. User should be able to ask the bot about general information.
-3. User should be able to ask the bot about courses in university.
+3. User should be able to ask the bot about:
+   * courses in university.
+
 4. User should be able to ask the bot about structual unit of TU.
 5. User should be able to ask the bot about educational institutions of TU.
 6. User should be able to ask the bot about courses in TU.
