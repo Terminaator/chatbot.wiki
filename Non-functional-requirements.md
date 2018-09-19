@@ -1,1 +1,1 @@
-1 .A new user should be able to learn the application under 30 minutes or something like that
+1. A new user should be able to learn the application under 30 minutes. (Ease of Use) or something like that 
