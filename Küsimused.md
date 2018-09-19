@@ -23,3 +23,20 @@ A: loomulik
 For one Chatbots are great at customer service, **_handling simple to very complex requests_**. In ÕIS 2 context the bot could be used to ask information about my academic progress and all information around it, **send reminders**, ****make smart suggestions and more****, inside your favourite environment, like WhatsApp or Facebook Messenger. The **_chatbots front-end functionality can also be placed to ut.ee main_** page and be sort of a “continues project” emphasising machine learning.
 
 Eesti keeles peab vastama.
+
+
+##Meeting02
+Hea oleks kui oleks loomulik. Eesti keeles. Midagi siri sarnast.
+Voiks arvestada eelnevaid kusimusi. Tapsustavad kusimused.
+Projekti antakse jargmisele kursusele. 
+Ei salvesta infot kasutajate kohta. Pole vaja statistikat - Liiga palju jama. 
+Mingi opesoovitused susteem. 
+Notification susteem  - ei keskendu sellele. 
+Rohk backendi poolel, interface oleks hea. Mingi backend lahendus mis suhtleb frotendiga ja kasutab ois apisid. 
+Tehnilise poole pealt baas tehtud, vundament olemas, et oleks edasi arendatav. 
+Dokumentatsioon peab olema. Juhised kuidas asi kaib ja kuidas edasi arendada. 
+Tutorial - kaskude list. 
+Kui tuleb hasti valja siis kuhugi ulesse. 
+Sisselogimist ei ole praeguses ois2. Tuleks midagi valja moelda. 
+Ainult info jaoks. 
+Alustuseks autentimiseta. 
