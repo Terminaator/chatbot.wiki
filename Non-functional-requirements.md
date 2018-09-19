@@ -7,3 +7,8 @@
 7. Errors shouldn't crash the system.
 8. Project can be given over to next year students.
 9. The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+) versions.
+10. Project initial architectural choices:
+   * Python 3+
+   * Framework Django
+   * Library estnltk
+   * Frontend Angularjs
