@@ -13,8 +13,7 @@
    * his/hers
       * detail(s).
       * notifications.
-
-   *persons in TU.
+   * persons in TU.
 
 
 ## miscellaneous
