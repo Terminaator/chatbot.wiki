@@ -7,7 +7,7 @@
 7. Dokumentatsioon
 8. Kuidas süsteem välja näeb nagu, mida soovite saada täpsemalt.
 9. Loomulik või käsklused
-10. Milline ois2 tuleb ja mis seal teha saab
+10. Milline ois2 tuleb ja mis seal teha saab (https://ois2.ut.ee/#/dashboard)
 11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
 12. Milline on koige keerulisem kusimus mida voidakse kusida?
 12.5. Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
