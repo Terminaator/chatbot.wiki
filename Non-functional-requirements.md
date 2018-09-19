@@ -6,3 +6,4 @@
 6. The bot should return an answer in at most 3 seconds. Unless there are more than 10 queries at the same time.
 7. Errors shouldn't crash the system.
 8. Project can be given over to next year students.
+9. The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+) versions.
