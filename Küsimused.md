@@ -26,6 +26,7 @@ Eesti keeles peab vastama.
 
 
 ##Meeting02
+
 Hea oleks kui oleks loomulik. Eesti keeles. Midagi siri sarnast.
 Voiks arvestada eelnevaid kusimusi. Tapsustavad kusimused.
 Projekti antakse jargmisele kursusele. 
