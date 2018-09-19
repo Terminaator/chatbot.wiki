@@ -2,6 +2,7 @@
 1. User should be able to authenticate.
 3. User should be able to ask the bot about general information like:
    * courses in TU.
+       * credits(EAP)
    * structual unit of TU.
    * educational institutions of TU.
    * courses in TU.
