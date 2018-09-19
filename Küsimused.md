@@ -3,14 +3,16 @@
 3. Annab abi, mida õppida?
 4. Tehnoloogia
 5. Kas chatbot peab arvestama ka eelmisi küsimusi?
+A: Ikka võiks jah
 6. Mida soovitate kasutada arendamiseks(keel, jms)?
 7. Dokumentatsioon
 8. Kuidas süsteem välja näeb nagu, mida soovite saada täpsemalt.
 9. Loomulik või käsklused
+A: loomulik
 10. Milline ois2 tuleb ja mis seal teha saab (https://ois2.ut.ee/#/dashboard)
 11. Kui kiiresti peaks kasutaja soovitud info katte saama(mitu sekundit, küsimist, ..)?
 12. Milline on koige keerulisem kusimus mida voidakse kusida?
-12.1 Mis peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
+12.1 peaks olema küsimuse pikkuse piir? liiga pika küsimuse töötlemine oleks üsna ressursimahukas. 
 13. Kui palju inimesi korraga kasutaks seda? Kui optimeeritud peab olema?
 14. Kas ainult info/teabe/soovituste saamiseks või ka muudatuste tegemise vahend (nt registreeri ainele)? 
 15. Mis peaks olema tehtud, et lugeda projekti lõpetatuks?
@@ -19,3 +21,5 @@
 18. Kas on vajalik tutorial(kuidas kasutada chatbot)?
 
 For one Chatbots are great at customer service, **_handling simple to very complex requests_**. In ÕIS 2 context the bot could be used to ask information about my academic progress and all information around it, **send reminders**, ****make smart suggestions and more****, inside your favourite environment, like WhatsApp or Facebook Messenger. The **_chatbots front-end functionality can also be placed to ut.ee main_** page and be sort of a “continues project” emphasising machine learning.
+
+Eesti keeles peab vastama.
