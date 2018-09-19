@@ -14,7 +14,7 @@
    * his/hers
       * general data (number of study book, Id code, etc)
       * notifications (show number of new messages)
-      * curriculum
+      * course schedule
    * persons in TU.
 
 
