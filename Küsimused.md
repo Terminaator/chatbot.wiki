@@ -15,4 +15,4 @@
 14. Kas ainult info/teabe/soovituste saamiseks või ka muudatuste tegemise vahend (nt registreeri ainele)? 
 15. 
 
-For one Chatbots are great at customer service, _handling simple to very complex requests_. In ÕIS 2 context the bot could be used to ask information about my academic progress and all information around it, send reminders, make smart suggestions and more, inside your favourite environment, like WhatsApp or Facebook Messenger. The _chatbots front-end functionality can also be placed to ut.ee main_ page and be sort of a “continues project” emphasising machine learning.
+For one Chatbots are great at customer service, **_handling simple to very complex requests_**. In ÕIS 2 context the bot could be used to ask information about my academic progress and all information around it, **send reminders**, ****make smart suggestions and more****, inside your favourite environment, like WhatsApp or Facebook Messenger. The **_chatbots front-end functionality can also be placed to ut.ee main_** page and be sort of a “continues project” emphasising machine learning.
