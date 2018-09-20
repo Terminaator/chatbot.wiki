@@ -1,5 +1,5 @@
 ## All users
-1. User should be able to authenticate.
+1. User should be able to authenticate with their UT username and password.
 2. User should be able to ask the bot about general information like:
    * courses in UT
        * credits(EAP)
@@ -9,6 +9,7 @@
    * curriculum in UT
 3. User should be able communicate with the bot in natural Estonian language.
 4. The bot should greet the user in the beginning of the conversation.
+5. User should be able to ask instructions how to use this chatbot with a specified keyword from the bot. 
 
 ## Authenticated user
 1. User should be able to ask the bot about his/hers:
