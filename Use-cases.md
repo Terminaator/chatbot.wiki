@@ -1,8 +1,7 @@
 ## UC 1 First time opening the chat
 
 ### Preconditions
-User is not in chat with the bot
-User has never used the bot before
+User is not in chat with the bot and never has been
 
 ### Primary actor
 User
