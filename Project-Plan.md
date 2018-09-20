@@ -13,14 +13,31 @@ Our project manager is Meelis, he is going to check if all tasks are going to be
 Task is considered to be done, when we have tested it and also got positive feedback from the client. 
 ## Scope
 All time estimates and assignees are in our [issue tracker](https://github.com/Terminaator/chatbot/issues). 
+
 **1st iteration:**
 1. Project plan 
 2. Non-functional requirements list
 3. Set up issue tracker
 4. Functional requirements 
 5. Project vision
-6. Set up VCS
+6. Set up VCS 
+
 **2nd iteration**
+1. Detailed requirements 
+2. UI mockup
+3. Release notes
+
+**Tasks involving programming: **
+1. UI ready
+2. Processing of the user sentences.
+3. Query forming. 
+4. Replying to user.    
+3. User can ask bot about: 
+    * courses
+    * structural units of UT
+    * curriculum in UT 
+    * educational institutes of UT 
+
 ## Tools for developing
 * Django framework
 * Python 3
