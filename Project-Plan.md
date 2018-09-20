@@ -27,7 +27,7 @@ All time estimates and assignees are in our [issue tracker](https://github.com/T
 2. UI mockup
 3. Release notes
 
-**Tasks involving programming: **
+** Tasks involving programming: **
 1. UI ready
 2. Processing of the user sentences.
 3. Query forming. 
