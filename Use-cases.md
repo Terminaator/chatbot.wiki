@@ -35,8 +35,7 @@ User
 ## UC-3 Asking an unauthorized question
 
 ### Preconditions
-User is not in the chat
-User is not authenticated
+User is not in the chat and isn't authenticated
 
 ### Primary actor
 User
