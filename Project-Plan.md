@@ -12,7 +12,15 @@ We ask feedback from client every time we get some functionality to work. In the
 Our project manager is Meelis, he is going to check if all tasks are going to be handled by some team member. If some tasks are not done in specified time frame, then Meelis is going to assign the task to suitable team member. Specific task will be implemented by the task's assignee. We will do functional and non-functional testing. Test will be written by the person who wrote the code to be tested. Code will be reviewed by the team members while developing. Verification is done by the testers and our client will validate it.  
 Task is considered to be done, when we have tested it and also got positive feedback from the client. 
 ## Scope
-
+All time estimates and assignees are in our [issue tracker](https://github.com/Terminaator/chatbot/issues). 
+**1st iteration: **
+1. Project plan 
+2. Non-functional requirements list
+3. Set up issue tracker
+4. Functional requirements 
+5. Project vision
+6. Set up VCS
+**2nd iteration**
 ## Tools for developing
 * Django framework
 * Python 3
