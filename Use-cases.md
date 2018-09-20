@@ -26,7 +26,7 @@ User
 
 ### Main scenario
 1. User opens the chat
-2. User asks the bot a simple question "Mitu eap on tarkvaraprojekt?"
+2. User asks the bot a simple question "Mitu eap on kursusel tarkvaraprojekt?"
 3. The bot answers "Tarkvaraprojekti maht on 6 eap."
 
 ### Alternative scenario(s)
@@ -50,3 +50,42 @@ User
 
 ### Alternative scenario(s)
 * Some information could still be out of reach. So the bot would still say that the user doesn't have access to it.
+
+## UC-4 Asking a question with a typo in keyword
+
+### Preconditions
+User is not in the chat
+
+### Primary actor
+User
+
+### Main scenario
+1. User opens the chat
+2. User asks a question with a typo like "Mitu eap on kursusel tarkvraprojekt?"
+3. The bot asks specifying question "Kas mõtlesite kursust tarkvaraprojekt?"
+4. User answers "jah"
+5. The bot answers to initial question "Tarkvaraprojekti maht on 6 eap."
+
+### Alternative scenario(s)
+* The user can answer with different course name in whitch case the bot's answer would also chance.
+* The user can give a disagreeing answer like "ei", in whitch case the bot should ask another specifying question.
+
+## UC-5 Asking a question with not enough information
+
+### Preconditions
+User is not in the chat
+
+### Primary actor
+User
+
+### Main scenario
+1. User opens the chat
+2. User asks a unspecific question like "Mis kursused on 3eap?"
+3. The bot asks specifying question "Palun täpsustage valdkonda"
+4. User answers "loodus ja täppisteadused"
+5. The bot again asks "Mis instituut?"
+6. User answers "arvutiteadused"
+7. The bot lists all course names that are 3 ects
+
+### Alternative scenario(s)
+* The questions may vary
