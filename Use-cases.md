@@ -87,13 +87,14 @@ User
 * The user can answer with different course name in which case the bot's answer would also chance.
 * The user can give a disagreeing answer like "ei", in which case the bot should ask another specifying question.
 
+
+### Functional requirements covered:
+2. The bot should ask the User for specifying questions if required.
+
 ## UC-5 Asking a question with not enough information
 
 ### Preconditions
 User is not in the chat
-
-### Functional requirements covered:
-2. The bot should ask the User for specifying questions if required.
 
 ### Primary actor
 User
@@ -109,6 +110,3 @@ User
 
 ### Alternative scenario(s)
 * The questions may vary
-
-### Functional requirements covered:
-2. The bot should ask the User for specifying questions if required.
