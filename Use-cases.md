@@ -110,3 +110,6 @@ User
 
 ### Alternative scenario(s)
 * The questions may vary
+
+### Functional requirements covered:
+2. The bot should ask the User for specifying questions if required.
