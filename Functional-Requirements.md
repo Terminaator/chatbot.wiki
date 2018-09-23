@@ -12,7 +12,7 @@
 5. User should be able to ask instructions how to use this chatbot with a specified keyword from the bot. [UC1](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-1-first-time-opening-the-chat)
 
 ## Authenticated user [UC3](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-3-asking-an-unauthorized-question)
-1. User should be able to ask the bot about his/hers: [UC1](https://github.com/Terminaator/chatbot/wiki/uc-2-asking-a-simple-question)
+1. User should be able to ask the bot about his/hers: [UC2](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-2-asking-a-simple-question)
    * general data (number of study book, Id code, etc)
    * notifications (show number of new messages)
    * course schedule
