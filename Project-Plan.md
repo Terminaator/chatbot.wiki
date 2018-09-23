@@ -38,14 +38,14 @@ All time estimates and assignees are in our [issue tracker](https://github.com/T
     * curriculum in UT 
     * educational institutes of UT 
 
-** 3rd iteration **
+**3rd iteration**
 1. All core user cases covered
 2. Automated tests
 3. Continuous Integration
 4. Requirements are identified
 5. Scope
 
-** 4th iteration ** 
+**4th iteration** 
 1. Application covers all the requirements defined
 2. Automated tests
 3. CI present
