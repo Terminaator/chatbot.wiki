@@ -21,7 +21,9 @@ User
 5. User should be able to ask instructions how to use this chatbot with a specified keyword from the bot.
 
 ### Related issues:
-#10
+[#10](https://github.com/Terminaator/chatbot/issues/10)
+[#11](https://github.com/Terminaator/chatbot/issues/11)
+[#12](https://github.com/Terminaator/chatbot/issues/12)
 
 ## UC-2 Asking a simple question
 
