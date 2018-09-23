@@ -24,6 +24,9 @@ User
 [#10](https://github.com/Terminaator/chatbot/issues/10)
 [#11](https://github.com/Terminaator/chatbot/issues/11)
 [#12](https://github.com/Terminaator/chatbot/issues/12)
+[#20](https://github.com/Terminaator/chatbot/issues/20)
+[#21](https://github.com/Terminaator/chatbot/issues/21)
+[#24](https://github.com/Terminaator/chatbot/issues/24)
 
 ## UC-2 Asking a simple question
 
@@ -41,10 +44,24 @@ User
 ### Alternative scenario(s)
 * The question and answer may vary
 
+
 ### Functional requirements covered:
 3. User should be able communicate with the bot in natural Estonian language.
 2. User should be able to ask the bot about general information like:
 * courses in UT
+
+### Related issues:
+[#10](https://github.com/Terminaator/chatbot/issues/10)
+[#11](https://github.com/Terminaator/chatbot/issues/11)
+[#12](https://github.com/Terminaator/chatbot/issues/12)
+[#16](https://github.com/Terminaator/chatbot/issues/16)
+[#21](https://github.com/Terminaator/chatbot/issues/21)
+[#25](https://github.com/Terminaator/chatbot/issues/25)
+[#26](https://github.com/Terminaator/chatbot/issues/26)
+[#27](https://github.com/Terminaator/chatbot/issues/27)
+[#28](https://github.com/Terminaator/chatbot/issues/28)
+
+
 ## UC-3 Asking an unauthorized question
 
 ### Preconditions
@@ -73,6 +90,19 @@ User
 2. User should be able to ask the bot about Lecturers' office hours
 3. User should be able to ask the bot about people in UT
 
+### Related issues:
+[#10](https://github.com/Terminaator/chatbot/issues/10)
+[#11](https://github.com/Terminaator/chatbot/issues/11)
+[#12](https://github.com/Terminaator/chatbot/issues/12)
+[#16](https://github.com/Terminaator/chatbot/issues/16)
+[#21](https://github.com/Terminaator/chatbot/issues/21)
+[#22](https://github.com/Terminaator/chatbot/issues/22)
+[#25](https://github.com/Terminaator/chatbot/issues/25)
+[#26](https://github.com/Terminaator/chatbot/issues/26)
+[#27](https://github.com/Terminaator/chatbot/issues/27)
+
+
+
 ## UC-4 Asking a question with a typo in keyword
 
 ### Preconditions
@@ -96,6 +126,18 @@ User
 ### Functional requirements covered:
 2. The bot should ask the User for specifying questions if required.
 
+### Related issues:
+[#10](https://github.com/Terminaator/chatbot/issues/10)
+[#11](https://github.com/Terminaator/chatbot/issues/11)
+[#12](https://github.com/Terminaator/chatbot/issues/12)
+[#16](https://github.com/Terminaator/chatbot/issues/16)
+[#21](https://github.com/Terminaator/chatbot/issues/21)
+[#23](https://github.com/Terminaator/chatbot/issues/23)
+[#25](https://github.com/Terminaator/chatbot/issues/25)
+[#26](https://github.com/Terminaator/chatbot/issues/26)
+[#27](https://github.com/Terminaator/chatbot/issues/27)
+
+
 ## UC-5 Asking a question with not enough information
 
 ### Preconditions
@@ -118,3 +160,15 @@ User
 
 ### Functional requirements covered:
 2. The bot should ask the User for specifying questions if required.
+
+
+### Related issues:
+[#10](https://github.com/Terminaator/chatbot/issues/10)
+[#11](https://github.com/Terminaator/chatbot/issues/11)
+[#12](https://github.com/Terminaator/chatbot/issues/12)
+[#16](https://github.com/Terminaator/chatbot/issues/16)
+[#21](https://github.com/Terminaator/chatbot/issues/21)
+[#25](https://github.com/Terminaator/chatbot/issues/25)
+[#26](https://github.com/Terminaator/chatbot/issues/26)
+[#27](https://github.com/Terminaator/chatbot/issues/27)
+[#23](https://github.com/Terminaator/chatbot/issues/29)
