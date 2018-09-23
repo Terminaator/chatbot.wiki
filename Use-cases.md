@@ -171,4 +171,4 @@ User
 [#25](https://github.com/Terminaator/chatbot/issues/25)
 [#26](https://github.com/Terminaator/chatbot/issues/26)
 [#27](https://github.com/Terminaator/chatbot/issues/27)
-[#23](https://github.com/Terminaator/chatbot/issues/29)
+[#29](https://github.com/Terminaator/chatbot/issues/29)
