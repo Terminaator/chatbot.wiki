@@ -36,15 +36,14 @@ User
 ### Alternative scenario(s)
 * The question and answer may vary
 
-## UC-3 Asking an unauthorized question
-
-### Preconditions
-User is not in the chat and isn't authenticated
-
 ### Functional requirements covered:
 3. User should be able communicate with the bot in natural Estonian language.
 2. User should be able to ask the bot about general information like:
 * courses in UT
+## UC-3 Asking an unauthorized question
+
+### Preconditions
+User is not in the chat and isn't authenticated
 
 ### Primary actor
 User
@@ -60,11 +59,6 @@ User
 ### Alternative scenario(s)
 * Some information could still be out of reach. So the bot would still say that the user doesn't have access to it.
 
-## UC-4 Asking a question with a typo in keyword
-
-### Preconditions
-User is not in the chat
-
 ### Functional requirements covered:
 1. User should be able to authenticate with their UT username and password.
 1. User should be able to ask the bot about his/hers:
@@ -73,6 +67,12 @@ User is not in the chat
 * course schedule
 2. User should be able to ask the bot about Lecturers' office hours
 3. User should be able to ask the bot about people in UT
+
+## UC-4 Asking a question with a typo in keyword
+
+### Preconditions
+User is not in the chat
+
 ### Primary actor
 User
 
