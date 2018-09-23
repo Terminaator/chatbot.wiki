@@ -51,6 +51,7 @@ User
 3. User should be able communicate with the bot in natural Estonian language.
 2. User should be able to ask the bot about general information like:
 * courses in UT
+1. User should be able to ask the bot about his/hers:...
 
 ### Related issues:
 [#10](https://github.com/Terminaator/chatbot/issues/10)
