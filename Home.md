@@ -1,5 +1,5 @@
 ## Make ÕIS2 great again!
-###[1. Iteration](https://github.com/Terminaator/chatbot/wiki/1st-iteration)
+### [1. Iteration](https://github.com/Terminaator/chatbot/wiki/1st-iteration)
 ## ÕIS 2 Chatbot
 [Courses page project introduction](https://courses.cs.ut.ee/2018/tvp/fall/Main/2018OISchatbot)
 
