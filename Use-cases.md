@@ -20,6 +20,9 @@ User
 4. The bot should greet the user in the beginning of the conversation.
 5. User should be able to ask instructions how to use this chatbot with a specified keyword from the bot.
 
+### Related issues:
+#10
+
 ## UC-2 Asking a simple question
 
 ### Preconditions
