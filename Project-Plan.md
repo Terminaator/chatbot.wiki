@@ -38,6 +38,23 @@ All time estimates and assignees are in our [issue tracker](https://github.com/T
     * curriculum in UT 
     * educational institutes of UT 
 
+** 3rd iteration **
+1. All core user cases covered
+2. Automated tests
+3. Continuous Integration
+4. Requirements are identified
+5. Scope
+
+** 4th iteration ** 
+1. Application covers all the requirements defined
+2. Automated tests
+3. CI present
+4. Internal acceptance testing
+5. Non-functional requirements verification
+6. Release notes
+7. Peer-review analysis 
+
+
 ## Tools for developing
 * Django framework
 * Python 3
