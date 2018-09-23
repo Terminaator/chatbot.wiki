@@ -67,8 +67,8 @@ User
 5. The bot answers to initial question "Tarkvaraprojekti maht on 6 eap."
 
 ### Alternative scenario(s)
-* The user can answer with different course name in whitch case the bot's answer would also chance.
-* The user can give a disagreeing answer like "ei", in whitch case the bot should ask another specifying question.
+* The user can answer with different course name in which case the bot's answer would also chance.
+* The user can give a disagreeing answer like "ei", in which case the bot should ask another specifying question.
 
 ## UC-5 Asking a question with not enough information
 
