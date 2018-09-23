@@ -41,8 +41,10 @@ User
 2. User asks the bot a simple question "Mitu eap on kursusel tarkvaraprojekt?"
 3. The bot answers "Tarkvaraprojekti maht on 6 eap."
 
-### Alternative scenario(s)
-* The question and answer may vary
+### Alternative scenario - authenticated
+1. User opens the chat
+2. User asks the bot a simple question about personal data "Mis mu matrikli number on?"
+3. The bot answers "m345235"
 
 
 ### Functional requirements covered:
