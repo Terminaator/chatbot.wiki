@@ -8,7 +8,7 @@
    * courses in UT
    * curriculum in UT
 3. User should be able communicate with the bot in natural Estonian language.
-4. The bot should greet the user in the beginning of the conversation.
+4. The bot should greet the user in the beginning of the conversation. [UC1](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-1-first-time-opening-the-chat)
 5. User should be able to ask instructions how to use this chatbot with a specified keyword from the bot. 
 
 ## Authenticated user
