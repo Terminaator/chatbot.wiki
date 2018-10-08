@@ -41,7 +41,7 @@ User
 2. User asks the bot a simple question "Mitu eap on kursusel tarkvaraprojekt?"
 3. The bot answers "Tarkvaraprojekti maht on 6 eap."
 
-### Alternative scenario - authenticated
+### Alternative scenario - authenticated  [prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=27%3A0&scaling=min-zoom)
 1. User opens the chat
 2. User asks the bot a simple question about personal data "Mis mu matrikli number on?"
 3. The bot answers "m345235"
