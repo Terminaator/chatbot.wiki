@@ -6,7 +6,7 @@ User is not in chat with the bot and never has been
 ### Primary actor
 User
 
-### Main scenario
+### Main scenario  [prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=11%3A2&scaling=min-zoom)
 1. User opens the chat
 2. The chat is empty
 3. The bot greets the user
