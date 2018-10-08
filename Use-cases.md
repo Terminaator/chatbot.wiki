@@ -13,7 +13,7 @@ User
 4. The bot asks how it can help the user
 5. The bot also sends a help command
 
-### Alternative scenario(s)
+### Alternative scenario(s) [prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=24%3A57&scaling=min-zoom)
 * The bot greets the user by name if the user is authenticated
 
 ### Functional requirements covered: 
