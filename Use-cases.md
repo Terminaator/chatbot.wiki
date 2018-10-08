@@ -36,7 +36,7 @@ User is not in the chat
 ### Primary actor
 User
 
-### Main scenario
+### Main scenario  [prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=24%3A326&scaling=min-zoom)
 1. User opens the chat
 2. User asks the bot a simple question "Mitu eap on kursusel tarkvaraprojekt?"
 3. The bot answers "Tarkvaraprojekti maht on 6 eap."
