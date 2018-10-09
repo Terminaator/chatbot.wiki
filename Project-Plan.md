@@ -15,23 +15,25 @@ Task is considered to be done, when we have tested it and also got positive feed
 All time estimates and assignees are in our [issue tracker](https://github.com/Terminaator/chatbot/issues). 
 
 **1st iteration:**
-1. Project plan 
-2. Non-functional requirements list
-3. Set up issue tracker
-4. Functional requirements 
-5. Project vision
-6. Set up VCS 
+1. Project plan - Claudia (2h)
+2. Non-functional requirements list - Meelis, Paul, Einar, Claudia (2h)
+3. Set up issue tracker - Meelis, Paul, Einar, Claudia (2h)
+4. Functional requirements - Meelis, Paul, Einar (2h)
+5. Project vision - Paul (1h)
+6. Set up VCS - Paul (1h)
 
 **2nd iteration**
-1. Detailed requirements 
-2. UI mockup
-3. Release notes
+1. Detailed requirements - Meelis, Paul, Einar, Claudia (1h)
+2. UI mockups - Claudia (2h)
+3. Release notes - Meelis, Paul, Einar, Claudia (1h)
+4. Defining scope - Claudia (1h)
+5. Continuous Integration set up - Claudia (1h) 
 
 **Tasks involving programming:**
-1. UI ready
-2. Processing of the user sentences.
-3. Query forming. 
-4. Replying to user.    
+1. UI ready - Claudia (2h)
+2. Processing basic user sentences. - Meelis and Einar (6h)
+3. Query forming for some of the requests - Paul (4h)
+4. Replying to user. Paul, Claudia (3h)   
 3. User can ask bot about: 
     * courses
     * structural units of UT
@@ -39,20 +41,32 @@ All time estimates and assignees are in our [issue tracker](https://github.com/T
     * educational institutes of UT 
 
 **3rd iteration**
-1. All core user cases covered
-2. Automated tests
-3. Continuous Integration
-4. Requirements are identified
-5. Scope
+1. All core user cases covered - Meelis, Paul, Einar, Claudia (10h)
+2. Automated tests - Meelis, Paul, Einar, Claudia (2h)
+3. Continuous Integration Claudia (1h)
+4. Requirements are identified - Meelis, Einar, Paul, Claudia (2h)
+5. Scope Claudia (1h)
+
+Tasks involving programming:
+1. Processing authenticated user questions with estnltk - Meelis, Einar (8h) 
+2. Authentication system in place Paul, Claudia (8h) 
+3. Query forming for authentication needed API calls - Paul, Claudia (4h)
+4. Tests for provided functionality - Meelis, Einar, Paul, Claudia (3h)
+5. Refactoring - Meelis, Einar, Paul, Claudia (2h)
 
 **4th iteration** 
-1. Application covers all the requirements defined
-2. Automated tests
-3. CI present
-4. Internal acceptance testing
-5. Non-functional requirements verification
-6. Release notes
-7. Peer-review analysis 
+1. Application covers all the requirements defined - Meelis, Paul, Einar, Claudia (10h) 
+2. Automated tests - Meelis, Paul, Einar, Claudia (2h)
+3. CI present - Claudia (1h)
+4. Internal acceptance testing - Claudia (2h)
+5. Non-functional requirements verification - Meelis, Paul, Einar, Claudia (1h)
+6. Release notes - Meelis, Paul, Einar, Claudia (1h)
+7. Peer-review analysis - Meelis, Paul, Einar, Claudia (1h)
+
+Tasks involving programming: 
+1. Tests for provided functionality - Meelis, Einar, Paul, Claudia (2h)
+2. Refactoring - Meelis, Einar, Paul, Claudia (2h)
+
 
 
 ## Tools for developing
