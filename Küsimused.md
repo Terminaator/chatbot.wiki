@@ -54,3 +54,14 @@ Sisselogimist ei ole praeguses ois2. Tuleks midagi valja moelda.
 Ainult info jaoks. 
 
 Alustuseks autentimiseta. 
+
+## Meeting 3 (10.oktoober)
+
+Eesmärk - Saada informatsiooni autentimise kohta. 
+
+Ülevaade edusammudest, väike demo chatbotist. Hetkel kõik küsimused sellised, mis ei vaja autentimist. Siiamaani klient oli rahul sellega, mis meil näidata oli. 
+Chatboti kaks eraldi suunda - üks suund, mis kasutab õis2 API-sid ja teine suund, mis oskab ise teatud veebilehti läbi vaadata ja seega vastata ülikooliga seotud üldistele küsimustele. Näiteks: "Kuidas mul läheb?" või "Mis on akadeemiline kalender?"
+Arutelu, kas lasta meie tiimi õis2-e dev keskkonda sisse. Leppisime kokku, et kui rohkem on tehtud, et siis võib katsetada. 
+Easter Egg'id peaks kindlasti olemas olema. 
+Autentimise jaoks on vaja tokenit. Peaks olema kättesaadav, Paul on juba edukale seda korra katsetanud. Probleemide korral saab Slackist abi küsida. 
+
