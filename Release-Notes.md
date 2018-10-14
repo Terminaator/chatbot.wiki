@@ -1,1 +1,5 @@
-2. Iteration
+# 2. Iteration
+* Created infrastructure. Although there is no UI, the client should be able ask a question and get a response.
+* Bot can answer questions about course ects and ID
+
+
