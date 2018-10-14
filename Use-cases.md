@@ -73,7 +73,7 @@ User is not in the chat and isn't authenticated
 ### Primary actor
 User
 
-### Main scenario
+### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=2%3A83&scaling=min-zoom)
 1. User opens the chat
 2. User asks the bot a question that requires authentication
 3. The bot says that it can't answer the question unless user logs in
@@ -114,7 +114,7 @@ User is not in the chat
 ### Primary actor
 User
 
-### Main scenario
+### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=44%3A553&scaling=min-zoom)
 1. User opens the chat
 2. User asks a question with a typo like "Mitu eap on kursusel tarkvraprojekt?"
 3. The bot asks specifying question "Kas mõtlesite kursust tarkvaraprojekt?"
@@ -149,7 +149,7 @@ User is not in the chat
 ### Primary actor
 User
 
-### Main scenario
+### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=51%3A311&scaling=min-zoom)
 1. User opens the chat
 2. User asks a unspecific question like "Mis kursused on 3eap?"
 3. The bot asks specifying question "Palun täpsustage valdkonda"
