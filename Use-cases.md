@@ -151,12 +151,10 @@ User
 
 ### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=51%3A311&scaling=min-zoom)
 1. User opens the chat
-2. User asks a unspecific question like "Mis kursused on 3eap?"
-3. The bot asks specifying question "Palun täpsustage valdkonda"
-4. User answers "loodus ja täppisteadused"
-5. The bot again asks "Mis instituut?"
-6. User answers "arvutiteadused"
-7. The bot lists all course names that are 3 ects
+2. User asks a unspecific question like "tarkvaratehnika"
+3. The bot asks specifying question "Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu ja ainekoodi. Palun täpsusta!"
+4. User answers "eap"
+5. The bot answers "Tarkvaraprojekti maht on 6 eap."
 
 ### Alternative scenario(s)
 * The questions may vary
@@ -164,6 +162,7 @@ User
 ### Functional requirements covered:
 2. The bot should ask the User for specifying questions if required.
 
+_edit_: Changed the question but the idea is the same
 
 ### Related issues:
 [#10](https://github.com/Terminaator/chatbot/issues/10)
