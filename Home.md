@@ -2,6 +2,7 @@
 ### [The bot](http://193.40.33.98/)
 ### [1. Iteration](https://github.com/Terminaator/chatbot/wiki/1st-iteration)
 ### [2. Iteration](https://github.com/Terminaator/chatbot/wiki/2.-Iteration)
+### [3. Iteration](https://github.com/Terminaator/chatbot/wiki/3.-Iteration)
 ## ÕIS 2 Chatbot
 [Courses page project introduction](https://courses.cs.ut.ee/2018/tvp/fall/Main/2018OISchatbot)
 
