@@ -1,6 +1,6 @@
 ## Make ÕIS2 great again!
 ### [The bot](http://193.40.33.98/)
-### [What it can do](https://github.com/Terminaator/chatbot/wiki/Covered-Questions)
+### [What it can do (basically completed detailed requirements)](https://github.com/Terminaator/chatbot/wiki/Covered-Questions)
 ### [1. Iteration](https://github.com/Terminaator/chatbot/wiki/1st-iteration)
 ### [2. Iteration](https://github.com/Terminaator/chatbot/wiki/2.-Iteration)
 ### [3. Iteration](https://github.com/Terminaator/chatbot/wiki/3.-Iteration)
