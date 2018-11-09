@@ -1,6 +1,7 @@
 1. Clone the project
 2. Download and install Anaconda if you dont already have it.
 3. Install estlntk 1.6.1beta. "conda install -c estnltk -c conda-forge estnltk" Should work
-4. Install django
-5. Install everything else it say's it's missing
-6. Run manage.py with argument runserver
+4. If you are using Pycharm, then make sure it's using Anaconda's interpreter
+5. Install django
+6. Install everything else it says it's missing
+7. Run manage.py with argument runserver
