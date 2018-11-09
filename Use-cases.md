@@ -106,7 +106,7 @@ User
 
 
 
-## UC-4 Asking a question with a typo in keyword
+## UC-4 Asking a question where keywords are in any form
 
 ### Preconditions
 User is not in the chat
@@ -116,15 +116,12 @@ User
 
 ### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=44%3A553&scaling=min-zoom)
 1. User opens the chat
-2. User asks a question with a typo like "Mitu eap on kursusel tarkvraprojekt?"
-3. The bot asks specifying question "Kas mõtlesite kursust tarkvaraprojekt?"
-4. User answers "jah"
-5. The bot answers to initial question "Tarkvaraprojekti maht on 6 eap."
+2. User asks a question like "Mitu eapd saab tarkvaraprojekti läbimisel??"
+3. The bot answers: "Tarkvaraprojekti maht on 6 eap."
 
 ### Alternative scenario(s)
-* The user can answer with different course name in which case the bot's answer would also chance.
-* The user can give a disagreeing answer like "ei", in which case the bot should ask another specifying question.
-
+* The question may wary
+* The user may only say "tarkvaraprojekti" in which case the bot asks to specify what the user wants
 
 ### Functional requirements covered:
 2. The bot should ask the User for specifying questions if required.
@@ -139,7 +136,7 @@ User
 [#25](https://github.com/Terminaator/chatbot/issues/25)
 [#26](https://github.com/Terminaator/chatbot/issues/26)
 [#27](https://github.com/Terminaator/chatbot/issues/27)
-
+_edit_: Trying to find typos in course/structure units' names would be way too costly computationally. It would have made requests take really long and propably introduce a ton of bugs.
 
 ## UC-5 Asking a question with not enough information
 
