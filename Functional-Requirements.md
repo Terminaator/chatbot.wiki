@@ -23,4 +23,4 @@
 ## miscellaneous
 1. The bot should always give a reasonable answer.
 2. The bot should ask the User for specifying questions if required. [UC5](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-5-asking-a-question-with-not-enough-information)
-3. Bot should try to fix typo in user input if he can't find answer [UC4](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-4-asking-a-question-with-a-typo-in-keyword)
+3. The bot should be able to extract keywords if they are in another form [UC4](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-4-asking-a-question-with-a-typo-in-keyword)
