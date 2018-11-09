@@ -8,6 +8,7 @@ We have covered questions about the following topics
 * objectives
 * it's website (if it has)
 * lecturers
+* grading
 
 
 ## About Structural Units you can ask for
