@@ -13,6 +13,9 @@ We have covered questions about the following topics
 ## About Structural Units you can ask for
 * What it's code means (for example "mida tähendab LTAT?")
 * it's website (if it has)
+* phone number
+* email
+* address
 
 
 ## Other things you can say
