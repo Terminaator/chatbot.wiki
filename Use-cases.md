@@ -148,7 +148,7 @@ User
 
 ### Main scenario [Prototype](https://www.figma.com/proto/Dvlilx9FdrLKDFCviAOpTNvK/chatbot?node-id=51%3A311&scaling=min-zoom)
 1. User opens the chat
-2. User asks a unspecific question like "tarkvaratehnika"
+2. User asks a unspecific question like "tarkvaraprojekt"
 3. The bot asks specifying question "Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu ja ainekoodi. Palun täpsusta!"
 4. User answers "eap"
 5. The bot answers "Tarkvaraprojekti maht on 6 eap."
