@@ -18,6 +18,10 @@ We have covered questions about the following topics
 * email
 * address
 
+## About university specific things
+* for example get meaning of module, EAP, history of Univeristy of Tartu and so on
+* Ask who is currently who, for example who is currently recotr
+
 
 ## Other things you can say
 * greet the bot
