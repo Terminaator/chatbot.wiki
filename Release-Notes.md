@@ -14,3 +14,6 @@
 * Adding new questions was made simpler
 * Sentence processing was improved
 * CI was set up 
+### Bugs
+[#48](https://github.com/Terminaator/chatbot/issues/48)
+[#44](https://github.com/Terminaator/chatbot/issues/44)
