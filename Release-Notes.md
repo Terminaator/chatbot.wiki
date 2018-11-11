@@ -10,7 +10,7 @@
 * The bot tries to ask specifying question if user doesn't give enough information
 * Added basic conversation
 * Added help command
-* Added new tests
+* Added more tests
 * Adding new questions was made simpler
 * Sentence processing was improved
 * CI was set up 
