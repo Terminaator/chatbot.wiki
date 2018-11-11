@@ -6,7 +6,7 @@
 * The application is using Apache2 to run on UT's virtual server now.
 # 3. Iteration
 * Created basic UI
-* Added bunch of new questions
+* Added a bunch of new questions
 * The bot tries to ask specifying question if user doesn't give enough information
 * Added basic conversation
 * Added help command
