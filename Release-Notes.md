@@ -5,3 +5,8 @@
 * The bot can put words in different forms. (example: "tarkvaraprojekt" -> "tarkvaraprojekti")
 * The application is using Apache2 to run on UT's virtual server now.
 # 3. Iteration
+* Created basic UI
+* Bot can answer additional questions
+* Adding new questions was made simpler
+* Sentence processing was improved
+* CI was set up 
