@@ -4,6 +4,8 @@
 ### [1. Iteration](https://github.com/Terminaator/chatbot/wiki/1st-iteration)
 ### [2. Iteration](https://github.com/Terminaator/chatbot/wiki/2.-Iteration)
 ### [3. Iteration](https://github.com/Terminaator/chatbot/wiki/3.-Iteration)
+
+### [Lazer maze peer review](https://docs.google.com/document/d/1vlDQF0Xx9LfHnRFEkSF9J3I4e6Wo-FN0l1bMC4Ce7ME/edit?usp=sharing)
 ## ÕIS 2 Chatbot
 [How To Install](https://github.com/Terminaator/chatbot/wiki/How-to-Install)
 
