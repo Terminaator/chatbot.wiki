@@ -5,7 +5,7 @@
 * Removed duplicate method synthesizeWord in StructuralUnits
 
 ### Anti-Patterns
-* We tried to keep code style consistent. So we are writing all methods and variables in camel case. There were some methods and variables that were with underscores instead, fixed those to camel case as well. 
+* We tried to keep code style consistent, so we are writing all methods and variables in camel case. There were some methods and variables that were with underscores instead, changed those to camel case as well. 
 
 ### Inconsistencies
 * Fixed inconsistency with the 'eap' word usage in code - Changed those to uppercase, but left these to lowercase in tests, because it shouldn't matter what case the user uses when asking a question. 
