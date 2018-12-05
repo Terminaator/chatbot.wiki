@@ -37,6 +37,7 @@ We made the project as easy to understand as possible. We also created guides fo
 
 **9. The application should support the latest web browser (Chrome v53.0+ and Firefox v48.0+) versions.**
 
+I used https://www.browserling.com/ to test this. Our application worked on both of these versions.
 
 **10. Project initial architectural choices (Python 3+, Framework Django, Library estnltk, Frontend Angularjs)**
 
