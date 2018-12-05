@@ -1,7 +1,7 @@
 1. We let some potential end users test our application. Here is their summary
-a) There are still quite a lot of uncovered questions. Had some difficulty asking about things help command offers, but mostly got his answer. Said that it's fairly easy to use.
-b) Also had a lot of unanswered questions at first. Tried to ask questions that we couldnt cover yet. Sometimes used synonyms, that should have been correct, but sentenceProcesser didnt know them. Said that Help command should be more visible. Overally was easy to use.
-c) Also had unanswered questions at the beginning. After about 10 minutes knew what to ask for. Gave some recommendations: Improve help command, make to bot say what's missing from the users querry more often. for example user asks "hindamine", then the bot should say that the user should specify course.
+* There are still quite a lot of uncovered questions. Had some difficulty asking about things help command offers, but mostly got his answer. Said that it's fairly easy to use.
+* Also had a lot of unanswered questions at first. Tried to ask questions that we couldnt cover yet. Sometimes used synonyms, that should have been correct, but sentenceProcesser didnt know them. Said that Help command should be more visible. Overally was easy to use.
+* Also had unanswered questions at the beginning. After about 10 minutes knew what to ask for. Gave some recommendations: Improve help command, make to bot say what's missing from the users querry more often. for example user asks "hindamine", then the bot should say that the user should specify course.
 
 2. This held true.
 3.
