@@ -13,6 +13,7 @@ It held true.
 
 
 **4. The application should have 0 CSS mistakes according to CSS Validator.**
+![](https://lh6.googleusercontent.com/AlyP07vKyjRPwk2cOCw7G94MhvxolDFGPlhA3gybsndoPY45ICO63P8K0FrV7RRWxc6RW0sEhfuz8ZYdVsbN=w958-h969-rw)
 
 
 **5. The application should scale 100% with desktop, tablet and mobile screen sizes**
