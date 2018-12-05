@@ -8,7 +8,7 @@
 * We tried to keep code style consistent. So we are writing all methods and variables in camel case. There were some methods and variables that were with underscores instead, fixed those to camel case as well. 
 
 ### Inconsistencies
-* Fixed inconsistency with the 'eap' word usage in code - Changed those to uppercase, but in tests left those to lowercase, because it shouldn't matter what case the user uses when asking a question. 
+* Fixed inconsistency with the 'eap' word usage in code - Changed those to uppercase, but left these to lowercase in tests, because it shouldn't matter what case the user uses when asking a question. 
 * Did not fix the inconsistent usage of 'eap'de' and 'eapde'. 'eapd' was used as one of the tag word. 
 * Didn't fix the inconsistency with bot introduction, because it is more versatile when bot can answer differently to the question who it is. 
 * Fixed the inconsistent use of variable language (both Estonian and English was used). Now only in english.
