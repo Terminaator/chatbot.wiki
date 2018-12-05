@@ -11,7 +11,11 @@
 
 5. On desktop and tablet it's currently fine. On mobile the app is a too long. Our app was back-end focused. The front end was only made so we could show our app better.
 
-6. To test this I used a google chrome extension called RESTful Stress. I decided to test the bot with 20 with 10ms delays because if it can answer all these in 3s, it should easily do 10. For the question I chose "Mitu eap on tarkvaraprojekt?". This is the result: ![Stress test](https://i.imgur.com/oYPQV9S.png)
+6. To test this I used a google chrome extension called RESTful Stress. I decided to test the bot with 20 with 10ms delays because if it can answer all these in 3s, it should easily do 10. For the question I chose "Mitu eap on tarkvaraprojekt?". The settings I used: ![Settings](https://i.imgur.com/65inLo5.png)
+
+This is the result: ![Stress test](https://i.imgur.com/oYPQV9S.png)
+
+As you can see the bot answered to 20 questions in 2s
 
 7. Upon error, the bot says "Ma tõesti ei tea" and the user can ask again.
 
