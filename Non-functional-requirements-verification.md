@@ -4,11 +4,19 @@
 * Also had unanswered questions at the beginning. After about 10 minutes knew what to ask for. Gave some recommendations: Improve help command, make to bot say what's missing from the users querry more often. for example user asks "hindamine", then the bot should say that the user should specify course.
 
 2. This held true.
+
 3.
+
 4. 
+
 5. On desktop and tablet it's currently fine. On mobile the app is a too long. Our app was back-end focused. The front end was only made so we could show our app better.
-6.
+
+6. To test this I used a google chrome extension called RESTful Stress. I decided to test the bot with 20 with 10ms delays because if it can answer all these in 3s, it should easily do 10. For the question I chose "Mitu eap on tarkvaraprojekt?". This is the result: ![Stress test](https://i.imgur.com/oYPQV9S.png)
+
 7. Upon error, the bot says "Ma tõesti ei tea" and the user can ask again.
+
 8. We made the project as easy to understand as possible. We also created guides for installing the application and adding new questions.
+
 9.
+
 10. All the project's initial architectural choices remained the same.
