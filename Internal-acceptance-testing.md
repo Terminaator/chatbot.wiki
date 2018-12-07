@@ -3,7 +3,7 @@
 #### Alternative scenario(s) **Todo**  
 
 ### [UC-2 Asking a simple question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-2-asking-a-simple-question)
-#### Main scenario **passed**  
+#### Main scenario **failed**  
 * Courses questions - passed  
 * Structural unit questions - passed  
 * Misc questions - failed  
