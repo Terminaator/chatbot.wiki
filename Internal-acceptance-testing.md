@@ -1,9 +1,9 @@
 ### [UC-1 First time opening the chat](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-1-first-time-opening-the-chat)
-Main scenario **passed**
-Alternative scenario(s) **Todo**
+#### Main scenario **passed**  
+#### Alternative scenario(s) **Todo**  
 
 ### [UC-2 Asking a simple question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-2-asking-a-simple-question)
-Main scenario **passed**  
+#### Main scenario **passed**  
 * Courses questions - passed  
 * Structural unit questions - passed  
 * Misc questions - failed  
@@ -13,16 +13,16 @@ Main scenario **passed**
       * Question 'hangman' - failed  
       * Other questions - passed  
 
-Alternative scenario(s) **Todo**
+#### Alternative scenario(s) **Todo**
 
 ### [UC-3 Asking an unauthorized question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-3-asking-an-unauthorized-question)
-Main scenario **todo**
-Alternative scenario(s) **Todo**
+#### Main scenario **todo**  
+#### Alternative scenario(s) **Todo**  
 
 ### [UC-4 Asking a question where keywords are in any form](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-4-asking-a-question-where-keywords-are-in-any-form)
-Main scenario **passed**
-Alternative scenario(s) **passed**
+#### Main scenario **passed**  
+#### Alternative scenario(s) **passed**  
 
 ### [UC-5 Asking a question with not enough information](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-5-asking-a-question-with-not-enough-information)
-Main scenario **passed**
-Alternative scenario(s) **passed**
+#### Main scenario **passed**  
+#### Alternative scenario(s) **passed**  
