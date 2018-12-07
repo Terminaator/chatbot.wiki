@@ -9,7 +9,6 @@
 * Misc questions - failed  
       * Question 'Pealehe link' failed  
       * Question 'Kes on __' - failed  
-      * Question 'pilt' - failed  
       * Question 'hangman' - failed  
       * Other questions - passed  
 
