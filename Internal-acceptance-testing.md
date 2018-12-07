@@ -1,1 +1,1 @@
-.
+[https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-1-first-time-opening-the-chat](UC-1 First time opening the chat)
