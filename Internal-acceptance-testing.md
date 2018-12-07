@@ -15,8 +15,8 @@
 #### Alternative scenario(s) \*Todo*
 
 ### [UC-3 Asking an unauthorized question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-3-asking-an-unauthorized-question)
-#### Main scenario \*todo*  
-#### Alternative scenario(s) \*Todo*  
+#### Main scenario \*partial pass(no login)*  
+#### Alternative scenario(s) \*passed*  
 
 ### [UC-4 Asking a question where keywords are in any form](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-4-asking-a-question-where-keywords-are-in-any-form)
 #### Main scenario \*passed*  
