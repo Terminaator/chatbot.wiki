@@ -9,7 +9,7 @@
 * Misc questions - failed  
       * Question 'Pealehe link' failed  
       * Question 'Kes on __' - failed  
-      * Question 'hangman' - failed  
+      * Question 'hangman' - partial pass can't quit hangman and response is list  
       * Other questions - passed  
 
 #### Alternative scenario(s) \*partial pass*
