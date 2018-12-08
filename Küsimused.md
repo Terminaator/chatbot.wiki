@@ -65,3 +65,15 @@ Arutelu, kas lasta meie tiimi õis2-e dev keskkonda sisse. Leppisime kokku, et k
 Easter Egg'id peaks kindlasti olemas olema. 
 Autentimise jaoks on vaja tokenit. Peaks olema kättesaadav, Paul on juba edukale seda korra katsetanud. Probleemide korral saab Slackist abi küsida. 
 
+## Meeting 4 (14.11.2018)
+
+Ülevaade, mida oleme teinud. Tegime kliendile väikese demo, saime tagasisidet, et võiks chatboti graafilise liidese värve muuta. 
+Põhiline kokkusaamise põhjus oli testkasutaja küsimine. Me ei tahtnud enda isikliku kasutajaga autentimist katsetada. Kahjuks seda me ei saanud, sest neil testkasutajat veel loodud ei olnud, aga lubasid sellega tegeleda. 
+Saime idee, kuidas oma koodi ümber teha nii, et ei oleks nii palju if statemente. See teeks ka küsimuste lisamise lihtsamaks ja loogilisemaks.  
+
+
+## Meeting 5 (05.12.2018) 
+
+Ülevaade edusammudest ja muredest. Keskendusime seekord viimastele lisadele, mida võiks veel parandada, mida muuta. Leidsime, et kõige tähtsam on saada sessioonid tööle. Ülejäänud peaks olema juba korras.
+Arutasime ka, et kas lisada chatbot õis2-te katseks. Klient arvas, et kui neil aega üle jääb, võiks seda ka kindlasti teha. 
+Üks oluline punkt, mida klient rõhuta oli, et me kirjutaks hea dokumentatsiooni. 
