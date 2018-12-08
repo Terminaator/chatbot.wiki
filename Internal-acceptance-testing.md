@@ -13,7 +13,7 @@
       * Other questions - passed  
 
 #### Alternative scenario(s) \*partial pass*
-Question 'Mis mu matrkli number on?' doesn't work because there wasn't enough documentation in api to do it. Instead of that there is question 'Mis mu järgmine aine on?' and it works
+Question 'Mis mu matrkli number on?' doesn't work because there wasn't enough documentation in api to do it. Instead of that there is question 'Mis on mu järgmine aine?' and it works
 
 ### [UC-3 Asking an unauthorized question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-3-asking-an-unauthorized-question)
 #### Main scenario \*passed*  
