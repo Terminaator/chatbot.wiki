@@ -27,3 +27,6 @@
 * Bot can answer with pics and videos now
 * Added mockup testing. 
 * Created better documentation. 
+* Added questions about current weather in Tartu
+* Travis CI job now automatically updates server aswell
+
