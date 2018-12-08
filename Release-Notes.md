@@ -21,12 +21,14 @@
 # 4. Iteration
 * Created session management
 * Added authentication 
-* Refactored code - made adding new questions easier, reduced the amount of ifs
-* Created easter egg - hangman game
-* Added basic questions for authenticated user - for example "mis on mu martiklinumber?"
+* Refactored code - made adding new questions easier, reduced the amount of if statements
+* Added game: Hangman
+* Added jokes
+* Added questions about current weather in Tartu
+* Added basic questions for authenticated user - for example "Mis on minu järgmine aine"
 * Bot can answer with pics and videos now
 * Added mockup testing. 
 * Created better documentation. 
-* Added questions about current weather in Tartu
 * Travis CI job now automatically updates server aswell
+* Bugs #48 #44 fixed
 
