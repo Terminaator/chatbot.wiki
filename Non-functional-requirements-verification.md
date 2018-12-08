@@ -11,6 +11,7 @@ It held true.
 
 **3. Authenticated user request about his/her personal information is accurate, authentic, and without corruption.**
 
+Should be true.
 
 **4. The application should have 0 CSS mistakes according to CSS Validator.**
 ![CSS validator](https://i.imgur.com/lR42wOd.png)
