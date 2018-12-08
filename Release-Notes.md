@@ -17,3 +17,13 @@
 ##### Bugs
 [#48](https://github.com/Terminaator/chatbot/issues/48)
 [#44](https://github.com/Terminaator/chatbot/issues/44)
+
+# 4. Iteration
+* Created session management
+* Added authentication 
+* Refactored code - made adding new questions easier, reduced the amount of ifs
+* Created easter egg - hangman game
+* Added basic questions for authenticated user - for example "mis on mu martiklinumber?"
+* Bot can answer with pics and videos now
+* Added mockup testing. 
+* Created better documentation. 
