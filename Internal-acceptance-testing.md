@@ -6,9 +6,7 @@
 #### Main scenario \*partial pass*  
 * Courses questions - passed  
 * Structural unit questions - passed  
-* Misc questions - failed  
-      * Question 'Pealehe link' failed  
-      * Question 'Kes on __' - failed  
+* Misc questions - partial pass  
       * Question 'hangman' - partial pass can't quit hangman and response is list  
       * Other questions - passed  
 
