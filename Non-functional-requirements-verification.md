@@ -4,7 +4,8 @@ We let some potential end users test our application. Here is their summary
 * There are still quite a lot of uncovered questions. Had some difficulty asking about things help command offers, but mostly got his answer. Said that it's fairly easy to use.
 * Also had a lot of unanswered questions at first. Tried to ask questions that we couldnt cover yet. Sometimes used synonyms, that should have been correct, but sentenceProcesser didnt know them. Said that Help command should be more visible. Overally was easy to use.
 * Also had unanswered questions at the beginning. After about 10 minutes knew what to ask for. Gave some recommendations: Improve help command, make to bot say what's missing from the users querry more often. for example user asks "hindamine", then the bot should say that the user should specify course.
-* In the beginning didn't inderstand how to ask questions. Help command didn't help much. After 11 minutes understood how to ask questions. Suggestions: Improve help command with some examples how to ask, make answers for unknown questions more interesting, remember asked questions longer, so user doesn't need to type course name everytime
+* In the beginning didn't understand how to ask questions. Help command didn't help much. After 11 minutes understood how to ask questions. Suggestions: Improve help command with some examples how to ask, make answers for unknown questions more interesting, remember asked questions longer, so user doesn't need to type course name everytime
+* At first, user had no idea what and how to ask. Example questions were missing. Help command didn't help that much. Test user just wanted to use keywords, like "tunniplaan". But after about 10 minutes, test user was able to ask different questions and get meaningful answers from bot. 
 
 **2. If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)**
 
