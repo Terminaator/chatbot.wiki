@@ -1,6 +1,6 @@
 ### [UC-1 First time opening the chat](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-1-first-time-opening-the-chat)
 #### Main scenario \*passed*  
-#### Alternative scenario(s) \*passed* After login greets by name  
+#### Alternative scenario(s) \*passed*
 
 ### [UC-2 Asking a simple question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-2-asking-a-simple-question)
 #### Main scenario \*partial pass*  
@@ -10,8 +10,7 @@
       * Question 'hangman' - partial pass can't quit hangman and response is list  
       * Other questions - passed  
 
-#### Alternative scenario(s) \*partial pass*
-Question 'Mis mu matrkli number on?' doesn't work because there wasn't enough documentation in api to do it. Instead of that there is question 'Mis on mu järgmine aine?' and it works
+#### Alternative scenario(s) \*passed*
 
 ### [UC-3 Asking an unauthorized question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-3-asking-an-unauthorized-question)
 #### Main scenario \*passed*  
