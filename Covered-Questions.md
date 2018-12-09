@@ -27,3 +27,9 @@ We have covered questions about the following topics
 * greet the bot
 * Ask the link to moodle, courses.cs.ut.ee, õis, ester and University's front page
 * ask "kes/mis sa oled"
+
+## Authenticated user can
+* Ask what's his/hers:
+   * next course
+   * Studybook number (matrikli number)
+
