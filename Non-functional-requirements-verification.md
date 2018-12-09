@@ -7,6 +7,8 @@ We let some potential end users test our application. Here is their summary
 * In the beginning didn't understand how to ask questions. Help command didn't help much. After 11 minutes understood how to ask questions. Suggestions: Improve help command with some examples how to ask, make answers for unknown questions more interesting, remember asked questions longer, so user doesn't need to type course name everytime
 * At first, user had no idea what and how to ask. Example questions were missing. Help command didn't help that much. Test user just wanted to use keywords, like "tunniplaan". But after about 10 minutes, test user was able to ask different questions and get meaningful answers from bot. 
 
+In conclusion everyone had a bit of trouble using this bot at the beginning, but after about 10 minutes they knew how and what to ask for.
+
 **2. If the input data format changes, the developer will be able to make the required changes in < 20 person-hours (Extensibility)**
 
 It held true.
