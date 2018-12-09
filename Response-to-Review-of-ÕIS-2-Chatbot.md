@@ -1,3 +1,5 @@
+## [Review](https://github.com/stacc-dasso/woocommerce-extension/wiki/Review-of-%C3%95IS-2-Chatbot?fbclid=IwAR00JVfK2r40NOk-3_3X73Yv4FMHpyDGdrrOrtbx7vl0x_tT597dPyJqdu8)
+
 ### Bugs
 * Fixed the typo in possibleTopics
 
