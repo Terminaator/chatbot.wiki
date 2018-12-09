@@ -24,7 +24,7 @@
 * Added game: Hangman
 * Added jokes
 * Added questions about current weather in Tartu
-* Added basic questions for authenticated user - for example "Mis on minu järgmine aine"
+* Added basic questions for authenticated user - for example "Mis on minu järgmine aine" and "Mis mu matriklinumber on?"
 * Added questions, that require authentication
 * Bot can answer with pics and videos now
 * Added mockup testing. 
