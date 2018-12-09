@@ -25,6 +25,7 @@
 * Added jokes
 * Added questions about current weather in Tartu
 * Added basic questions for authenticated user - for example "Mis on minu järgmine aine"
+* Added questions, that require authentication
 * Bot can answer with pics and videos now
 * Added mockup testing. 
 * Created better documentation. 
