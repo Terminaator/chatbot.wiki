@@ -32,4 +32,5 @@
 * Travis CI job now automatically updates server aswell
 * Bugs [#48](https://github.com/Terminaator/chatbot/issues/48)
 [#44](https://github.com/Terminaator/chatbot/issues/44) fixed
-
+##### Bugs
+[#62](https://github.com/Terminaator/chatbot/issues/62)
