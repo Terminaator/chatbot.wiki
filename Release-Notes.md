@@ -15,8 +15,7 @@
 * Sentence processing was improved
 * CI was set up 
 ##### Bugs
-[#48](https://github.com/Terminaator/chatbot/issues/48)
-[#44](https://github.com/Terminaator/chatbot/issues/44)
+
 
 # 4. Iteration
 * Created session management
@@ -30,5 +29,6 @@
 * Added mockup testing. 
 * Created better documentation. 
 * Travis CI job now automatically updates server aswell
-* Bugs #48 #44 fixed
+* Bugs [#48](https://github.com/Terminaator/chatbot/issues/48)
+[#44](https://github.com/Terminaator/chatbot/issues/44) fixed
 
