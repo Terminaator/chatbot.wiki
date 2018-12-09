@@ -3,12 +3,10 @@
 #### Alternative scenario(s) \*passed*
 
 ### [UC-2 Asking a simple question](https://github.com/Terminaator/chatbot/wiki/Use-cases#uc-2-asking-a-simple-question)
-#### Main scenario \*partial pass*  
+#### Main scenario \*passed*  
 * Courses questions - passed  
 * Structural unit questions - passed  
-* Misc questions - partial pass  
-      * Question 'hangman' - passed
-      * Other questions - passed  
+* Misc questions - passed  
 
 #### Alternative scenario(s) \*passed*
 
