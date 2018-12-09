@@ -7,7 +7,7 @@
 * Courses questions - passed  
 * Structural unit questions - passed  
 * Misc questions - partial pass  
-      * Question 'hangman' - partial pass can't quit hangman and response is list  
+      * Question 'hangman' - passed
       * Other questions - passed  
 
 #### Alternative scenario(s) \*passed*
